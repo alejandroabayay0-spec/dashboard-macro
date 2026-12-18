@@ -1,4 +1,5 @@
 # Macro Dashboard: correlaciones macro vs. activos y opciones BTC
+![tests](https://github.com/alejandroabayay0-spec/dashboard-macro/actions/workflows/tests.yml/badge.svg)
 
 > **EN (summary):** Streamlit dashboard that measures how macro variables (DXY, VIX, US yields, TIPS real rate, 2s10s curve) co-move with the S&P 500, Nasdaq, Bitcoin and gold. It compares short- vs. long-window correlations and betas, classifies CPI / NFP / FOMC surprises, measures the market reaction from the release time, and adds a BTC options-positioning module (Deribit + Binance) with an hourly collector writing to SQLite. Python, pandas, Plotly, Docker, pytest, GitHub Actions. UI and docs in Spanish.
 
