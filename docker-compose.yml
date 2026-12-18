@@ -1,0 +1,11 @@
+services:
+  macro-dashboard:
+    build: .
+    container_name: macro-dashboard
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    environment:
+      - FRED_API_KEY=${FRED_API_KEY:-}
+    volumes:
+      - ./data:/app/data
